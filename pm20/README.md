@@ -5,6 +5,7 @@ Uses the Toolforge `https://pm20-sparql.toolforge.org/pm20/query` PM20 endpoint,
 Query | Description
 ------|------------
 [dummy](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/dummy.rq) | ([results](https://jneubert.de/sparql-lab/result?resultRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/results/dummy.json))
+[version_date](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/version_date.rq) | get the last modified date (using ../version_date.rq)
 [search_folders_by_text](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/search_folders_by_text.rq) | Search folders by text
 [count_folder_type](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/count_folder_type.rq) | Count pm20 ids in total, with docs and with link in WD, by folder type ([results](results/count_folder_type.tsv))
 [folder_names_qs](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/folder_names_qs.rq) | Folder names qs input for folders connected to WD items
