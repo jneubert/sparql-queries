@@ -28,6 +28,7 @@ where {
       } union {
         ?s a skos:ConceptScheme
       }
+      ?s a ?datasetClass .
       ?s ?property ?value .
     }
     values ( ?property ) {
