@@ -86,7 +86,7 @@ where {
   #
   # link to existing items with this id
   bind(uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query.wikidata.org/sparql',
-        '&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/item_by_pm20_id.rq',
+        '&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/wikidata/item_by_pm20_id.rq',
         '&pm20Id="', ?id, '"')) as ?item)
 }
 order by desc(?docCount) ?name

@@ -14,7 +14,7 @@ where {
   bind(str(?valueLang) as ?value)
   #
   bind(uri(concat('https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query',
-          '&queryRef=https://api.github.com/repos/jneubert/sparql-queries/contents/pm20/folder_by_value_sub.rq',
+          '&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/folder_by_value_sub.rq',
           '&language=', ?language, '&sub=', str(?sub), '&property=', str(?property), '&value="', ?value, '"')) as ?count)
 }
 group by ?value ?count
