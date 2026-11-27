@@ -49,7 +49,7 @@ where {
       }
     }
   }
-  bind(if(bound(?docCount), uri(concat('https://pm20.zbw.eu/dfgview/', $pm20Id)), '') as ?doc)
+  bind(if(bound(?docCount), uri(concat('https://pm20.zbw.eu/iiifview/folder/', $pm20Id)), '') as ?doc)
 }
 group by ?pm20 ?pm20Label ?life ?occupation ?clip ?wd ?wdLabel ?gnd ?gndLabel ?doc ?docCount
 order by ?pm20Label

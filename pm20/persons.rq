@@ -40,7 +40,7 @@ where {
     ?pm20 zbwext:activity/schema:location ?location .
   }
   filter (lang(?location) = ?language)
-  bind(uri(concat('https://pm20.zbw.eu/dfgview/', $pm20Id)) as ?doc)
+  bind(uri(concat('https://pm20.zbw.eu/iiifview/folder/', $pm20Id)) as ?doc)
 }
 group by ?pm20 ?pm20Label ?life ?doc ?docCount
 ##order by desc(?docCount)

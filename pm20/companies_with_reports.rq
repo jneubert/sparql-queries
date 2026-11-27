@@ -40,7 +40,7 @@ WHERE {
   # only companies with reports
   ?pm20 zbwext:reportCount ?repCount .
   filter(?repCount > 0)
-  bind(uri(concat('https://pm20.zbw.eu/dfgview/', $pm20Id)) as ?reports)
+  bind(uri(concat('https://pm20.zbw.eu/iiifview/folder/', $pm20Id)) as ?reports)
 }
 group by ?pm20 ?pm20Label ?fromTo ?notation ?type ?reports ?repCount
 order by ?pm20Label
