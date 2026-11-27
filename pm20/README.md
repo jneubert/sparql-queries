@@ -65,7 +65,7 @@ List | Description
 [member/roleName](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/count_value_sub.rq&sub=schema:member&property=schema:roleName) | Roles of organization members
 [location](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/count_value.rq&property=schema:location) | Location
 [broaderLocation](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/count_value.rq&property=zbwext:broaderLocation) | Broader location
-[countryCode](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/count_country_code.rq) | ISO 3166-1 alpha-2 country code (with country names from Wikidata)
+[count_country_code](https://jneubert.de/sparql-lab/?endpoint=https://pm20-sparql.toolforge.org/pm20/query&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/pm20/count_country_code.rq) | ISO 3166-1 alpha-2 country code (with country names from Wikidata)
 
 ### Film sections
 
