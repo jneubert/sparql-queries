@@ -47,7 +47,7 @@ where {
       filter(!contains(?note, 'folderCount'))
     }
   } minus {
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P10890 ?id .
     }
   }

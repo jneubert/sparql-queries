@@ -2,7 +2,6 @@
 # via GND or GeoNames from PM20
 #
 PREFIX gndo: <https://d-nb.info/standards/elementset/gnd#>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
@@ -13,8 +12,6 @@ construct {
     wdt:P1566 ?geoId .
 }
 where {
-  hint:Query hint:optimizer "None" .
-  #
   # get item data
   {
     ?wd wdt:P4293 ?pm20Id .

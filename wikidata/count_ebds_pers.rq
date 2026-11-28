@@ -27,7 +27,7 @@ where {
         }
         bind(strafter(str(?ebPers), '/gnd/') as ?gndId)
       } union {
-        service <https://query.wikidata.org/bigdata/namespace/wdq/sparql> {
+        service <https://query-next.wikidata.org/sparql> {
           ?wdPers wdt:P31 wd:Q5 ;
             wdt:P227 ?gndId .
         }

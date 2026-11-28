@@ -1,7 +1,6 @@
 # Count pm20 ids in total, with docs and with link in WD, by folder type
 #
 PREFIX dcterms: <http://purl.org/dc/terms/>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
 #
@@ -21,12 +20,11 @@ where {
     bind(0 as ?hasWdAndDocs)
   } union {
     # folders linked from WD
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       # since one pm20Id may be linked to multiple wd items,
       # we need 'distinct' here
       select distinct ?pm20 ?pm20Id
       where {
-        hint:Query hint:optimizer "None" .
         ?wd wdt:P4293 ?pm20Id .
         bind(uri(concat('https://pm20.zbw.eu/folder/', ?pm20Id)) as ?pm20)
       }

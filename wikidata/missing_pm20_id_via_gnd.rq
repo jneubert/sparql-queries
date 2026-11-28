@@ -2,16 +2,12 @@
 #
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX gndo: <https://d-nb.info/standards/elementset/gnd#>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 #
 select ?gndId ?pm20 ?pm20Label ?wd ?wdLabel ?qsStatement
 where {
-  # query optimizer can make some queries so slow, that they hit the timeout
-  hint:Query hint:optimizer "None" .
-  #
   # Reach out to PM20 endpoint
   service <https://zbw.eu/beta/sparql/pm20/query> {
     ?pm20 gndo:gndIdentifier ?gndId ;

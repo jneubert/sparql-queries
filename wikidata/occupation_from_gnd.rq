@@ -2,15 +2,11 @@
 #
 PREFIX gndo:  <https://d-nb.info/standards/elementset/gnd#>
 PREFIX gnd:  <https://d-nb.info/gnd/>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 #
 select ?qid ?occupationQid ?gndId
 where {
-  # with query optimizer activated, query times out ...
-  hint:Query hint:optimizer "None" .
-  #
   # occupation IDs in GND and Wikidata
   values ( ?occupationGndId ?occupationQid ) {
     ( '4066533-1' 'Q188094' ) # economist

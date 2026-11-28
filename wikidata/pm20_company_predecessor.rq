@@ -3,7 +3,6 @@
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX gndo: <https://d-nb.info/standards/elementset/gnd#>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX p: <http://www.wikidata.org/prop/>
 PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
 PREFIX ps: <http://www.wikidata.org/prop/statement/>
@@ -19,8 +18,6 @@ select distinct ?pm20Id ?pm20 ?pm20Label ?fromTo ?predecessor ?predecessorLabel 
 ### (remove after checking duplicate warning at sample)
 ###select ?pm20 ?pm20Label ?predecessorPm20Id (count(distinct ?wd2) as ?count) (sample(?wd2) as ?sample)
 where {
-  hint:Query hint:optimizer "None" .
-  #
   # all companies with predecessors from PM20
   service <https://zbw.eu/beta/sparql/pm20/query> {
     ?pm20 a zbwext:CompanyFolder ;

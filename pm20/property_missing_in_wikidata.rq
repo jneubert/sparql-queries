@@ -22,7 +22,7 @@ where {
     bind(strafter(str(?pm20), 'https://pm20.zbw.eu/folder/') as ?pm20Id)
   } minus {
     # minus all WD items for which the property alerady exists
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P4293 ?pm20Id ;
           ?wdProperty [] .
     }

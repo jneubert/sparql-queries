@@ -1,6 +1,5 @@
 # Items with multiple PM20 co entries (narrow match excluded)
 #
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX p: <http://www.wikidata.org/prop/>
 PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
 PREFIX ps: <http://www.wikidata.org/prop/statement/>
@@ -13,8 +12,6 @@ where {
   {
     select ?wd (count(?statement) as ?count)
     where {
-      hint:Query hint:optimizer "None" .
-      #
       # all WD items for this subset
       ?wd p:P4293 ?statement .
       ?statement ps:P4293 ?pm20Id .

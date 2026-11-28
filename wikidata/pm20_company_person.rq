@@ -2,7 +2,6 @@
 #
 PREFIX dc: <http://purl.org/dc/elements/1.1/>
 PREFIX dct: <http://purl.org/dc/terms/>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX p: <http://www.wikidata.org/prop/>
 PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
 PREFIX ps: <http://www.wikidata.org/prop/statement/>
@@ -15,8 +14,6 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 #
 select distinct ?pm20Id ?pm20Label ?qid ?founderQid ?boardQid ?advisoryQid ?fromTo ?from ?to
 where {
-  hint:Query hint:optimizer "None" .
-  #
   # org -> pers
   values ( ?roleName ?property ) {
 #    ( "Gründer"@de wdt:P112 )

@@ -42,7 +42,7 @@ where {
       filter(?signature != 'AG')
     }
   } minus {
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P8483 ?signature .
     }
   }

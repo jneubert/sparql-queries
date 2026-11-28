@@ -19,7 +19,7 @@ where {
     #
   } minus {
     # entries linked in Wikidata
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       select ?pm20Id
       where {
         ?wd wdt:P4293 ?pm20Id .

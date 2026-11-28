@@ -24,7 +24,7 @@ where {
   }
   #
   # add country label from Wikidata
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     values ( ?language ) {
       ( "de" )
     }

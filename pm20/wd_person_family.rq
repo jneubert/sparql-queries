@@ -14,11 +14,11 @@ where {
               dct:identifier ?pm20familyId ;
               skos:prefLabel ?pm20Label ;
               dct:hasPart ?pm20person .
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wdfamily wdt:P4293 ?pm20familyId .
   }
   bind(strafter(str(?pm20person), 'https://pm20.zbw.eu/folder/') as ?pm20personId)
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wdperson wdt:P31 wd:Q5 ;
               wdt:P4293 ?pm20personId .
     filter(not exists {

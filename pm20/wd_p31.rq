@@ -41,7 +41,7 @@ where {
   }
   #
   # get items missing a class
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wd p:P4293 ?statement .
     ?statement ps:P4293 ?pm20Id .
     optional {

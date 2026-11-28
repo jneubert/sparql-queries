@@ -31,7 +31,7 @@ where {
   #
   # link for company list per industry
   bind(strafter(str(?industry), str(wd:)) as ?industryQid)
-  bind(uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query.wikidata.org/sparql&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/companies_pm20_by_industry.rq&industryQid=', ?industryQid)) as ?cnt)
+  bind(uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query-next.wikidata.org/sparql&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/companies_pm20_by_industry.rq&industryQid=', ?industryQid)) as ?cnt)
   #
   service wikibase:label { bd:serviceParam wikibase:language "[AUTO_LANGUAGE],en,de,fr,es,pt". }
 }

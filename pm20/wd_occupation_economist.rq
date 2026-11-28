@@ -15,7 +15,7 @@ where {
     ( 'Sozialwissenschaft'@de 'Q15319501' )
     ( 'Geowissenschaft'@de 'Q11424604' )
   }
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     bind(uri(concat(str(wd:), ?occupationQid)) as ?occupation)
     ?wd wdt:P4293 ?pm20Id ;
         wdt:P31 wd:Q5 .

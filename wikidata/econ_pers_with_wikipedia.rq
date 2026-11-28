@@ -6,13 +6,9 @@ PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX schema: <http://schema.org/>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 #
 select ?page ?wd ?gndId
 where {
-  # runs forever when the optimizer is active
-  hint:Query hint:optimizer "None" .
-  #
   # change here for German or other Wikipedia
   values ( ?wikipedia ) {
     ( <https://en.wikipedia.org/> )

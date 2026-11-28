@@ -27,7 +27,7 @@ where {
   # existing mappings to Wikidata
   optional {
     # ?nta is not bound within the service clause!
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       select *
       where {
         ?wd wdt:P8483 ?ntaWd .

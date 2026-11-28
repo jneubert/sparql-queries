@@ -17,7 +17,7 @@ where {
   values ( ?language ) {
     ( 'de' )
   }
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     # also change in main query!
     values ( ?language ) {
       ( 'de' )

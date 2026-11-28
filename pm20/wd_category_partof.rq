@@ -8,7 +8,7 @@ PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 select distinct ?subjectCode ?broaderSubjectCode ?wd ?qid ?partOf
 where {
   # only apply to category items existing in Wikidata
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wd wdt:P31 wd:Q92707903 ;
         wdt:P8484 ?subjectCode .
     bind(replace(?subjectCode, '_', ' ') as ?notation)
@@ -27,7 +27,7 @@ where {
   }
   # look up according WD category items
   optional {
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wdBroader wdt:P31 wd:Q92707903 ;
                  wdt:P8484 ?broaderSubjectCode .
     }

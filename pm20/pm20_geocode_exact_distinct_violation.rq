@@ -10,7 +10,7 @@ PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 #
 select distinct ?wd ?wdLabel ?relation ?relationLabel ?geoCode
 where {
-  service <https://query.wikidata.org/bigdata/namespace/wdq/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     select ?wd ?wdLabel ?relation ?relationLabel ?geoCode
     where {
       # identify items with multiple PM20 geo code values

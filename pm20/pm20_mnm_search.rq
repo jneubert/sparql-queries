@@ -62,7 +62,7 @@ where {
 
   # exclude alreday exactly linked entries
   optional {
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd p:P4293 ?statement .
       ?statement ps:P4293 ?id .
       optional {
@@ -85,7 +85,7 @@ where {
   bind(uri(concat('https://zbw.eu/beta/tmp/pm20_qs_create.html#', replace(?id, "/", "_"))) as ?qs)
   #
   # link to existing items with this id
-  bind(uri(concat('https://jneubert.de/sparql-lab/?endpoint=https://query.wikidata.org/sparql',
+  bind(uri(concat('https://jneubert.de/sparql-lab/?endpoint=https://query-next.wikidata.org/sparql',
         '&queryRef=https://codeberg.org/api/v1/repos/jneubert/sparql-queries/contents/wikidata/item_by_pm20_id.rq',
         '&pm20Id="', ?id, '"')) as ?item)
 }

@@ -9,7 +9,7 @@ PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 #
 select distinct ?item ?itemLabel ?notation ?qs
 where {
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?item wdt:P31 wd:Q91257459 ; 
           wdt:P4293 ?pm20Id .
     filter(not exists {
@@ -25,7 +25,7 @@ where {
   }
   bind(replace(?notation, " ", "_") as ?subjectCode)
   
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wdSubject wdt:P8484 ?subjectCode .
   }
   

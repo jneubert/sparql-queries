@@ -6,7 +6,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 SELECT DISTINCT ?stwId (str(?stwLabelLang) as ?stwLabel) ?wikidata (str(?wdLabelLang) as ?wdLabel) ?lcsh
 WHERE {
   #including the Wikidata SPAQRL Endpoint to get the WD labels from the Q-objects 
-  service <https://query.wikidata.org/bigdata/namespace/wdq/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
       # wikidata object has an STW identifier  
       ?wikidata wdt:P3911 ?stwId .
       # wikidata object has an LoC identifier

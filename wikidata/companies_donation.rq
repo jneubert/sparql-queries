@@ -3,7 +3,6 @@
 #
 PREFIX dct: <http://purl.org/dc/terms/>
 PREFIX frapo: <http://purl.org/cerif/frapo/>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX p: <http://www.wikidata.org/prop/>
 PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
 PREFIX ps: <http://www.wikidata.org/prop/statement/>
@@ -18,7 +17,6 @@ select ?wikiLang ?catalog ('M-n-m' as ?catalogLabel)
 (str(sum(?new)) as ?itemsCreated)
 (concat(str(round(sum(?new) / count(distinct ?id)*1000)/10), ' %') as ?percentageCreated)
 where {
-  hint:Query hint:optimizer "None" .
   #
   # existing Mix-n-match catalogs
   values ( ?wikiLang ?catalogId ) {

@@ -1,6 +1,5 @@
 # Get missing document counts (free and total) for folders connected to WD items
 #
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX p: <http://www.wikidata.org/prop/>
 PREFIX pq: <http://www.wikidata.org/prop/qualifier/>
 PREFIX ps: <http://www.wikidata.org/prop/statement/>
@@ -12,7 +11,6 @@ PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
 #
 select ?qsStatement ?item ?itemLabel ?pm20 (?pm20Id as ?pm20Label) ?numberWorks ?accessibleOnline
 where {
-  hint:Query hint:optimizer "None" .
   ?item p:P4293 ?statement .
   ?statement ps:P4293 ?pm20Id .
   filter(isLiteral(?pm20Id))

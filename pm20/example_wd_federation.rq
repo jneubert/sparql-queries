@@ -18,7 +18,7 @@ where {
   filter(?freeDocCount > 0)
   #
   # Include information from the Wikidata Query Service
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     # Wikidata items for the persons
     ?item wdt:P31 wd:Q5 ;
           wdt:P4293 ?personId ;

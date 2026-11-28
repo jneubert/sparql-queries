@@ -15,7 +15,7 @@ PREFIX dct: <http://purl.org/dc/terms/>
 select ?qsStatement ?item ?ware (?prefLabel as ?wareLabel)
 where {
   # get ids and labels from WD endpoint
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     # statments about wareId
     ?statement ps:P10890 ?wareId .
     filter(isLiteral(?wareId))

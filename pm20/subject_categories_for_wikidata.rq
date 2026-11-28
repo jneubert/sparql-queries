@@ -43,7 +43,7 @@ where {
   #
   # filter out categories already existing in WD
   } minus {
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P8484 ?subjectCode .
     }
   }

@@ -1,7 +1,6 @@
 # List of items with NACE codes
 #
 PREFIX bd: <http://www.bigdata.com/rdf#>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX wd: <http://www.wikidata.org/entity/> 
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
 PREFIX wikibase: <http://wikiba.se/ontology#>
@@ -13,8 +12,6 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 #
 select distinct ?naceCode ?wd ?wdLabel (str(count(?company)) as ?companyCount)
 where {
-  hint:Query hint:optimizer "None" .
-  #
   ?wd wdt:P4496 ?naceCode .
   #
   # restrict to (subtypes of) economic activity

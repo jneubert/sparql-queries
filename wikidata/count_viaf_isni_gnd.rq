@@ -14,7 +14,7 @@ select (count(distinct ?wd) as ?wdCount)
 (sum(?isniGndIds) as ?isniGndCount)
 (sum(?viafGndIsniIds) as ?viafGndIsniCount)
 where {
-#  service <https://query.wikidata.org/bigdata/namespace/wdq/sparql> {
+#  service <https://query-next.wikidata.org/sparql> {
     ?wd wdt:P31 wd:Q5 .
     optional {
       ?wd wdt:P214 ?viafId .

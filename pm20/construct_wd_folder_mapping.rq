@@ -11,7 +11,7 @@ construct {
   ?wd ?skosRelation ?pm20 .
 }
 where {
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     # wd items with PM20 ID
     ?wd wdt:P4293 ?pm20Id .
     filter(isLiteral(?pm20Id))

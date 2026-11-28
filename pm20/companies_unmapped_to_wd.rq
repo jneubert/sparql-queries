@@ -25,7 +25,7 @@ where {
     }
   } minus {
     # remove all allready existing pm20 ids
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P4293 ?pm20Id .
     }
   }

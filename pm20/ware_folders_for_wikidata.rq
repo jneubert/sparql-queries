@@ -52,13 +52,13 @@ where {
   } minus {
     # filter out folders already existing in WD
     # for wares, no common class exists
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P31 wd:Q113376528 ;
           wdt:P4293 ?pm20Id .
     }
   }
   # Look up linked Wikidata items
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wdWare wdt:P10890 ?wareId .
 
     # only exact matching countries

@@ -20,7 +20,7 @@ where {
     bind(str(?sLabelLang) as ?sLabel)
     ?s gndo:gndIdentifier ?id .
   }
-  service <http://query.wikidata.org/sparql> {
+  service <http://query-next.wikidata.org/sparql> {
     ?wd wdt:P227 ?id .
   }
 }

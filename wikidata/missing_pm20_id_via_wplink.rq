@@ -1,6 +1,5 @@
 # Create qs statements for adding P4293 statements to items linked via WP pagelinks from PM20
 #
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 PREFIX schema: <http://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX wd: <http://www.wikidata.org/entity/>
@@ -10,7 +9,6 @@ PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
 select ?pm20 ?pm20Label ?wp ?wpLabel  ?wd ?wdx ?qsStatement
 where {
   # times out with optimizer
-  hint:Query hint:optimizer "None" .
   #
   service <https://zbw.eu/beta/sparql/pm20/query> {
     ?pm20 a zbwext:CompanyFolder ;

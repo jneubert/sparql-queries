@@ -60,13 +60,13 @@ where {
     }
   } minus {
     # filter out folders already existing in WD
-    service <https://query.wikidata.org/sparql> {
+    service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P31 wd:Q91257459 ;
           wdt:P4293 ?pm20Id .
     }
   }
   # Look up linked Wikidata items
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     ?wdSubject wdt:P8484 ?subjectCode .
 
     # only exact matching countries

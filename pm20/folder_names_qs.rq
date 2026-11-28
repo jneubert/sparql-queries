@@ -15,7 +15,7 @@ PREFIX dct: <http://purl.org/dc/terms/>
 select ?qsStatement ?item ?itemLabel ?pm20 (?prefLabel as ?pm20Label)
 where {
   # get ids and labels from WD endpoint
-  service <https://query.wikidata.org/sparql> {
+  service <https://query-next.wikidata.org/sparql> {
     # do not create for sh and wa, because that would be redundant (labels)
     values ( ?type ) {
       ( 'pe' )

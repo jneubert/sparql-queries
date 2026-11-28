@@ -6,15 +6,13 @@ PREFIX prov: <http://www.w3.org/ns/prov#>
 PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX bd: <http://www.bigdata.com/rdf#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
-PREFIX hint: <http://www.bigdata.com/queryHints#>
 #
 select ?prop ?propLabel (str(count(?item)) as ?countLabel)
-  (uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query.wikidata.org/sparql',
+  (uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query-next.wikidata.org/sparql',
           '&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/pm20_references_for_property.rq',
           '&pid="', ?pid, '"')) as ?count)
 where
 {
-  hint:Query hint:optimizer "None" .
   # stated in 20th century press archives and/or
   # references a certain PM20 folder
   {
