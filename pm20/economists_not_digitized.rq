@@ -1,0 +1,33 @@
+# Economists with not yet digitized material
+
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX schema: <http://schema.org/>
+PREFIX rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
+
+SELECT distinct ?name ?temporal ?occupation WHERE {
+  # Person
+  ?pm20 a zbwext:PersonFolder ;
+    skos:prefLabel ?name ;
+
+    # field of activity
+    zbwext:activity/schema:about ?label ;
+
+    # restricts to people with press articles
+    dcterms:temporal ?temporal .
+
+  # no digitized documents
+  filter(not exists {?pm20 zbwext:totalDocCount [] })
+
+  # restrict to field "Wirtschaftswissenschaft"
+  filter(lang(?label) = 'de')
+  bind(str(?label) as ?field)
+  filter(strstarts(?field, 'Wirtschaftswissenschaft'))
+
+  optional {
+    ?pm20 schema:hasOccupation ?occupation .
+  }
+}
+order by asc(?name)
