@@ -17,6 +17,7 @@ where {
   values ( ?language ) {
     ( 'de' )
   }
+  # get information about the workplace from Wikidata
   service <https://query-next.wikidata.org/sparql> {
     # also change in main query!
     values ( ?language ) {
