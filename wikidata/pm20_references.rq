@@ -8,7 +8,7 @@ PREFIX bd: <http://www.bigdata.com/rdf#>
 PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 #
 select ?prop ?propLabel (str(count(?item)) as ?countLabel)
-  (uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query-next.wikidata.org/sparql',
+  (uri(concat('https://sparql-lab.toolforge.org/?endpoint=https://query-next.wikidata.org/sparql',
           '&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/pm20_references_for_property.rq',
           '&pid="', ?pid, '"')) as ?count)
 where

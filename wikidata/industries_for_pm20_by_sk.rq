@@ -138,7 +138,7 @@ where {
   }
   # link for company list per industry
   bind(strafter(str(?industry), str(wd:)) as ?industryQid)
-  bind(uri(concat('http://zbw.eu/beta/sparql-lab/?endpoint=https://query-next.wikidata.org/sparql&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/companies_pm20_by_industry.rq&industryQid=', ?industryQid)) as ?list)
+  bind(uri(concat('https://sparql-lab.toolforge.org/?endpoint=https://query-next.wikidata.org/sparql&queryRef=https://api.github.com/repos/zbw/sparql-queries/contents/wikidata/companies_pm20_by_industry.rq&industryQid=', ?industryQid)) as ?list)
   #
   optional {
     service wikibase:label {
