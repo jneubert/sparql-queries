@@ -1,0 +1,46 @@
+# Persons with identifiers
+#
+PREFIX dcterms: <http://purl.org/dc/terms/>
+PREFIX gndo: <https://d-nb.info/standards/elementset/gnd#>
+PREFIX schema: <http://schema.org/>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+PREFIX wd: <http://www.wikidata.org/entity/>
+PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
+#
+select distinct ?pm20 ?pm20Label ?description ?wdId ?gndId 
+#?doc (str(?docCount) as ?docLabel)
+where {
+  values ( ?language ) {
+    ( 'de' )
+  }
+  {
+    ?pm20 a zbwext:PersonFolder ;
+          skos:prefLabel ?pm20Label ;
+          zbwext:freeDocCount ?docCount ;
+          dcterms:identifier ?pm20Id .
+    filter(?docCount > 0)
+    #
+  }
+  optional {
+    ?pm20 zbwext:wdIdentifier ?qid .
+  }
+  optional {
+    ?pm20 gndo:gndIdentifier ?gndId .
+  }
+  optional {
+    ?pm20 skos:exactMatch ?wd .
+    bind(strafter(str(?pm20person), 'https://pm20.zbw.eu/folder/') as ?pm20personId)
+    service <https://query-next.wikidata.org/sparql> {
+      ?wd wdt:P31 wd:Q5 ;
+          wdt:P4293 ?pm20personId .
+      bind(strafter(str(?wd), str(wd:)) as ?wdId)
+    }
+  }
+  optional {
+    ?wd schema:description ?description .
+  }
+  bind(uri(concat('https://pm20.zbw.eu/iiifview/folder/', $pm20Id)) as ?doc)
+}
+##order by desc(?docCount)
+order by asc(?pm20Label)
