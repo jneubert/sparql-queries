@@ -30,6 +30,7 @@ where {
   }
   optional {
     ?pm20 skos:exactMatch ?wd .
+    filter( contains(str(?wd), str(wd:)) )
     bind(strafter(str(?pm20person), 'https://pm20.zbw.eu/folder/') as ?pm20personId)
     service <https://query-next.wikidata.org/sparql> {
       ?wd wdt:P31 wd:Q5 ;
@@ -38,7 +39,9 @@ where {
     }
   }
   optional {
-    ?wd schema:description ?description .
+    service <https://query-next.wikidata.org/sparql> {
+      ?wd schema:description ?description .
+    }
   }
   bind(uri(concat('https://pm20.zbw.eu/iiifview/folder/', $pm20Id)) as ?doc)
 }
