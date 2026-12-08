@@ -6,6 +6,7 @@ PREFIX schema: <http://schema.org/>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 PREFIX wd: <http://www.wikidata.org/entity/>
 PREFIX wdt: <http://www.wikidata.org/prop/direct/>
+PREFIX wikibase: <http://wikiba.se/ontology#>
 PREFIX zbwext: <http://zbw.eu/namespaces/zbw-extensions/>
 #
 select distinct ?pm20 ?pm20Label ?description ?wdId ?gndId 
@@ -39,8 +40,8 @@ where {
     }
   }
   optional {
-    service <https://query-next.wikidata.org/sparql> {
-      ?wd schema:description ?description .
+    SERVICE wikibase:description {
+      bd:serviceParam wikibase:language "de" .
     }
   }
   bind(uri(concat('https://pm20.zbw.eu/iiifview/folder/', $pm20Id)) as ?doc)
